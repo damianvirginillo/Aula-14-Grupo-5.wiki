@@ -1,6 +1,6 @@
 # 1_ ¿Comenta y/o fundamenta: ¿consideras que se ha cometido alguna infracción o algún delito?
 
-## Si, se cometio un delito. Por que se infligio la ley por que se filtraron datos personales de los clientes
+## Si, se cometió un delito. Por que se infligió la ley cuando se filtraron datos personales de los clientes.
 
 # 2_ Si la respuesta a la pregunta anterior fue contestada afirmativamente, responde: ¿qué leyes, decretos y/o normas aprendidas pueden haber sido vulneradas?
 
@@ -8,8 +8,8 @@
 
 # 3_ Si tú fueras uno de los dueños de los animalitos fotografiados cuyos datos personales fueron expuestos; ¿dónde podrías denunciarlos y por qué?
 
-## Distancia con clave fiscal de la AFIP nivel 2 o superior. Incurrió en el delito de la no protección de datos personales
+## Distancia con clave fiscal de la AFIP nivel 2 o superior. Incurrió en el delito de la no protección de datos personales.
 
 # 4_ Fundamente quién o quiénes  serían a tu criterio el/los  responsables de la publicación y de los datos allí contenidos: ¿el dueño de la veterinaria? ¿El programador que hizo la página web?, ¿Los dueños de los animalitos por brindar sus datos a la Veterinaria? ¿el servidor? y ¿Qué responsabilidad le correspondería a cada uno de ellos?.
 
-## Ambas partes tiene responsabilidad en el delito. El veterinario facilito los datos sensibles de sus clientes, la programador es que subió los datos sin el consentimiento sin consultar antes al dueño
+## Ambas partes tienen responsabilidad en el delito. El veterinario facilito los datos sensibles de sus clientes, y el programador es quien subió los datos sin el consentimiento y sin consultar antes al dueño.
