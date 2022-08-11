@@ -13,3 +13,4 @@
 # 4_ Fundamente quién o quiénes  serían a tu criterio el/los  responsables de la publicación y de los datos allí contenidos: ¿el dueño de la veterinaria? ¿El programador que hizo la página web?, ¿Los dueños de los animalitos por brindar sus datos a la Veterinaria? ¿el servidor? y ¿Qué responsabilidad le correspondería a cada uno de ellos?.
 
 ## Ambas partes tienen responsabilidad en el delito. El veterinario facilito los datos sensibles de sus clientes, y el programador es quien subió los datos sin el consentimiento y sin consultar antes al dueño.
+El responsable y las personas que intervengan en cualquier fase del tratamiento de datos personales están obligados al secreto profesional respecto de los mismos. Tal obligación subsistirá aun después de finalizada su relación con el titular del archivo de datos.
