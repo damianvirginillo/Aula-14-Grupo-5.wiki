@@ -4,7 +4,8 @@
 
 # 2_ Si la respuesta a la pregunta anterior fue contestada afirmativamente, responde: ¿qué leyes, decretos y/o normas aprendidas pueden haber sido vulneradas?
 
-### 
+### la Ley 25.326 que tiene por objeto la protección integral de los datos personales asentados en archivos, registros, bancos de datos, u otros medios técnicos de tratamiento de datos.
+
 
 # 3_ Si tú fueras uno de los dueños de los animalitos fotografiados cuyos datos personales fueron expuestos; ¿dónde podrías denunciarlos y por qué?
 
