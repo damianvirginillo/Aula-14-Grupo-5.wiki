@@ -10,6 +10,6 @@
 
 ## Distancia con clave fiscal de la AFIP nivel 2 o superior. Incurrió en el delito de la no protección de datos personales
 
-# 4_Fundamente quién o quiénes  serían a tu criterio el/los  responsables de la publicación y de los datos allí contenidos: ¿el dueño de la veterinaria? ¿El programador que hizo la página web?, ¿Los dueños de los animalitos por brindar sus datos a la Veterinaria? ¿el servidor? y ¿Qué responsabilidad le correspondería a cada uno de ellos?.
+# 4_ Fundamente quién o quiénes  serían a tu criterio el/los  responsables de la publicación y de los datos allí contenidos: ¿el dueño de la veterinaria? ¿El programador que hizo la página web?, ¿Los dueños de los animalitos por brindar sus datos a la Veterinaria? ¿el servidor? y ¿Qué responsabilidad le correspondería a cada uno de ellos?.
 
 ## Ambas partes tiene responsabilidad en el delito. El veterinario facilito los datos sensibles de sus clientes, la programador es que subió los datos sin el consentimiento sin consultar antes al dueño
